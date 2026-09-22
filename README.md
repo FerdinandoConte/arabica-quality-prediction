@@ -4,7 +4,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4+-F7931E.svg)
 ![XGBoost](https://img.shields.io/badge/XGBoost-2.0+-189FDD.svg)
 ![SHAP](https://img.shields.io/badge/SHAP-0.45+-7B3FE4.svg)
-![Tests](https://github.com/DeveloperMatt02/arabica-quality-prediction/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/FerdinandoConte/arabica-quality-prediction/actions/workflows/tests.yml/badge.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 > Course project for **Applied Statistics** - MSc in Computer Science and Engineering (AI track), Politecnico di Milano, 2026.
@@ -168,7 +168,7 @@ The analysis was carried out as a group project. This repository is the refactor
 
 * **Carlo Aspren Gines Lara**
 * **Caterina Biella**
-* **Ferdinando Conte**
+* **Ferdinando Conte** - [GitHub](https://github.com/FerdinandoConte) · [LinkedIn](https://www.linkedin.com/in/ferdinando-conte/)
 * **Daniele Perego**
 * **Nicolas Oberi**
 * **Matteo Trossi** - [GitHub](https://github.com/DeveloperMatt02) · [LinkedIn](https://linkedin.com/in/matteotrossi)
