@@ -101,7 +101,7 @@ Every learned transformation (altitude means, moisture median, rare-variety pool
 ### Installation
 
 ```bash
-git clone https://github.com/DeveloperMatt02/arabica-quality-prediction.git
+git clone https://github.com/FerdinandoConte/arabica-quality-prediction.git
 cd arabica-quality-prediction
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[notebooks,dev]"
